@@ -1,6 +1,6 @@
 ﻿var tareas = new List<(string Nombre, int Prioridad)>
 {
-    ("Estudiar Git a fonodo", 1),
+    ("Repasar Git", 1),
     ("Hacer el deber", 2)
 };
 foreach (var t in tareas.OrderBy(t => t.Prioridad))
